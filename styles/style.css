@@ -1,0 +1,294 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Shearing Style */
+
+.font-quicksand {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+}
+
+
+.container{
+    max-width: 1040px;
+    margin: 0px auto;
+}
+
+.home-color{
+    color: #FEA301;
+}
+
+.paragraph{
+    font-size: 16px;
+    color: #111111;
+    margin-bottom: 24px;
+}
+
+.linear1{
+    background: linear-gradient(rgba(152, 216, 236, 0.658), white , white , white);
+}
+.linear2{
+    background: linear-gradient(rgba(234, 240, 186, 0.658), white , white , white);
+}
+.linear3{
+    background: linear-gradient(rgba(166, 170, 233, 0.658), white , white , white);
+}
+
+/* main style */
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0px;
+    align-items: center;
+    border-bottom: 1px solid black;
+}
+
+nav .logo-container{
+    display: flex;
+    gap: 11px;
+    align-items: center;
+}
+
+nav .logo-container img{
+    width: 62px;
+    height: 52px; 
+}
+
+nav .logo-container h2{
+    font-size: 32px;
+    line-height: 30px;
+}
+
+nav ul{
+    display: flex;
+    gap: 32px;
+    list-style: none;
+}
+
+nav ul a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 30px;
+}
+
+nav button{
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 600px;
+    color: #FFFFFF;
+    padding: 13px 60px;
+    background-color: #FEA301;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    animation: 2s rotate alternate linear 5 ;
+}
+
+nav button:hover{
+    background-color: rgb(33, 101, 228);
+    color: black;
+}
+
+@keyframes rotate {
+    from{
+        transform: rotate(-5deg);
+    }
+    to{
+        transform: rotate(5deg);
+        color: rgb(29, 27, 27);
+        background-color: #04c7f8a1;
+    }
+}
+
+.hero-section{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.hero-section .hero-contain h2{
+    font-size: 56px;
+    line-height: 61px;
+    margin-bottom: 24px;
+}
+
+.hero-section .hero-contain button{
+    background-color: #111111;
+    color: #FFFFFF;
+    font-size: 18px;
+    padding: 10px 47px;
+    border-radius: 12px;
+    border: none;
+}
+
+.hero-section .hero-contain button:hover{
+    background-color: rgb(33, 101, 228);
+    color: black;
+}
+
+.Curriculum-section{
+    padding: 60px 0px;
+    text-align: center;
+}
+
+.Curriculum-section h2{
+    font-size: 46px;
+    margin-bottom: 80px;
+}
+
+.Curriculum-contain {
+    display: flex;
+    gap: 28px;
+}
+
+.Curriculum-contain .card{
+    border-radius: 18px;
+    padding: 50px 30px;
+    box-shadow: 0px 0px 8px 0px #00000054;
+    margin-bottom: 80px;
+}
+
+.Curriculum-contain .card h3{
+    font-size: 24px;
+    line-height: 30px;
+    color: #202020;
+    margin: 22px 0px;
+}
+
+.Curriculum-contain .card a{
+    text-decoration: none;
+}
+
+.Curriculum-section .arrow-button button{
+    border: none;
+}
+
+.Curriculum-section .arrow-button button img{
+    width: 70%;
+}
+
+.storis{
+    background: linear-gradient(white, rgba(241, 216, 136, 0.808));
+    padding-bottom: 80px;
+}
+
+.storis-section h2{
+    font-size: 46px;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+
+
+.stories-card-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 330px);
+    gap: 18px;
+}
+
+.stories1{
+    grid-column: span 2;
+    grid-row: span 2;
+    margin-right: 18px;
+}
+
+.stories-card {
+    border-radius: 16px;
+    background-color: #FFFFFF;
+    position: relative;
+}
+
+.stories-card img{
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    margin-bottom: 43px;
+}
+
+.top img{
+    width: 99%;
+    margin-bottom: 58px;   
+}
+
+.stories-card h3{
+    margin: 0px 54px 34px 37px ;
+}
+
+.stories-card button{
+    position: absolute;
+    padding: 10px 20px;
+    border-radius: 47px;
+    border: none;
+    background-color: #95B226;
+    color: #FFFFFF;
+    top: 157px;
+    left: 20px;
+    cursor: pointer;
+}
+
+.stories-card button:hover{
+    background-color: rgb(33, 101, 228);
+    color: black
+}
+
+.top button{
+    position: absolute;
+    padding: 10px 20px;
+    border-radius: 47px;
+    border: none;
+    background-color: #95B226;
+    color: #FFFFFF;
+    top: 230px;
+    left: 20px;
+}
+
+footer{
+    background-color: #8301fd;
+    padding: 80px 0px;
+}
+
+.footer-section{
+    display: flex;
+    justify-content: space-between;
+}
+
+.f-logo-container{
+    width: 390px;
+}
+
+.f-logo{
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.f-logo h2{
+    font-size: 42px;
+    line-height: 39px;
+    color: #FFFFFF;
+}
+
+.f-logo-container p{
+    color: #ffffffc2;
+}
+
+.footer-section h3{
+    color: #FFFFFF;
+    font-size: 24px;
+    margin-bottom: 32px;
+}
+
+.footer-section ul li {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.footer-section ul li a{
+    text-decoration: none;
+   color: #ffffffc2;
+}
